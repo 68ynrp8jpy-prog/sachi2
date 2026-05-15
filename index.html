@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sachini Cam Show | Official</title>
+    <style>
+        /* මුළු පිටුවේම වර්ණ පද්ධතිය */
+        body { 
+            font-family: 'Segoe UI', Roboto, sans-serif; 
+            background-color: #0f0f0f; /* කළු පසුබිම */
+            color: #ffffff; 
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container { 
+            max-width: 450px; 
+            margin: auto; 
+            background: #1a1a1a; 
+            padding: 25px; 
+            border-radius: 20px; 
+            box-shadow: 0 0 20px rgba(233, 30, 99, 0.3);
+            border: 1px solid #333;
+        }
+
+        h1 { 
+            color: #ff2d75; 
+            font-size: 28px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .sub-title {
+            color: #bbb;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .profile-img { 
+            width: 100%; 
+            border-radius: 15px; 
+            margin-bottom: 20px; 
+            border: 2px solid #ff2d75;
+        }
+
+        /* පැකේජ් කාඩ් එකක පෙනුම */
+        .package-card { 
+            background: #252525;
+            border: 1px solid #444; 
+            padding: 15px; 
+            margin-bottom: 12px; 
+            border-radius: 12px; 
+            text-align: left; 
+            cursor: pointer; 
+            transition: all 0.3s ease;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .package-card:hover { 
+            background-color: #333; 
+            border-color: #ff2d75;
+            transform: translateY(-2px);
+        }
+
+        /* තෝරාගත් විට වෙනස් වන ආකාරය */
+        .package-card input[type="radio"]:checked + .card-content {
+            color: #ff2d75;
+        }
+
+        .package-card input { 
+            margin-right: 15px; 
+            accent-color: #ff2d75;
+            width: 20px;
+            height: 20px;
+        }
+
+        .card-content {
+            flex-grow: 1;
+        }
+
+        .pkg-name {
+            display: block;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .pkg-details {
+            display: block;
+            font-size: 12px;
+            color: #aaa;
+        }
+
+        .price { 
+            font-weight: bold; 
+            color: #ff2d75; 
+            font-size: 16px;
+            margin-left: 10px;
+        }
+
+        /* WhatsApp Button */
+        .btn { 
+            background: linear-gradient(45deg, #ff2d75, #f700ff);
+            color: white; 
+            border: none; 
+            padding: 18px; 
+            font-size: 18px; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            margin-top: 25px; 
+            width: 100%; 
+            font-weight: bold; 
+            box-shadow: 0 4px 15px rgba(255, 45, 117, 0.4);
+            text-transform: uppercase;
+        }
+
+        .btn:hover { 
+            filter: brightness(1.2);
+            transform: scale(1.02);
+        }
+
+        .footer-note { 
+            font-size: 11px; 
+            margin-top: 20px; 
+            color: #666; 
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Sachini Cam Show</h1>
+    <div class="sub-title">Premium Live Services</div>
+    
+    <!-- පින්තූරය මෙතැනට -->
+    <img src="https://via.placeholder.com/400x500" alt="Sachini" class="profile-img">
+
+    <div id="packages">
+        <!-- Package 250 -->
+        <label class="package-card">
+            <input type="radio" name="pkg" value="RS 250 - Sex Chat Package (10 mins)">
+            <div class="card-content">
+                <span class="pkg-name">Sex Chat Package</span>
+                <span class="pkg-details">10 minutes session</span>
+            </div>
+            <span class="price">250/=</span>
+        </label>
+
+        <!-- Package 600 -->
+        <label class="package-card">
+            <input type="radio" name="pkg" value="RS 600 - Boobs & Pussy Show (5 mins)">
+            <div class="card-content">
+                <span class="pkg-name">Starter Cam Show</span>
+                <span class="pkg-details">5 Mins | Boobs & Pussy Show</span>
+            </div>
+            <span class="price">600/=</span>
+        </label>
+
+        <!-- Package 1200 -->
+        <label class="package-card">
+            <input type="radio" name="pkg" value="RS 1200 - Hard Fingering & Feet (10 mins)">
+            <div class="card-content">
+                <span class="pkg-name">Hard Fingering Show</span>
+                <span class="pkg-details">10 Mins | Full Show | Feet OK</span>
+            </div>
+            <span class="price">1200/=</span>
+        </label>
+
+        <!-- Package 2400 -->
+        <label class="package-card">
+            <input type="radio" name="pkg" value="RS 2400 - Toy Use & Full Show (20 mins)">
+            <div class="card-content">
+                <span class="pkg-name">Ultra Premium Toy Show</span>
+                <span class="pkg-details">20 Mins | Toy Use | Squeezing</span>
+            </div>
+            <span class="price">2400/=</span>
+        </label>
+
+        <!-- Package 6000 -->
+        <label class="package-card" style="border: 1px dashed #ff2d75;">
+            <input type="radio" name="pkg" value="RS 6000 - Customer Choice Full Custom">
+            <div class="card-content">
+                <span class="pkg-name">Custom Request</span>
+                <span class="pkg-details">ඔබ කියන දේවල් සිදු කරයි</span>
+            </div>
+            <span class="price">6000/=</span>
+        </label>
+    </div>
+
+    <button class="btn" onclick="sendToWhatsApp()">Book Now via WhatsApp</button>
+    
+    <div class="footer-note">
+        * ෆන් වලින් සුවර් වී අඳුනා ගත්තොත් පමණක් මීට් විය හැක.<br>
+        © 2026 Sachini Cam Show
+    </div>
+</div>
+
+<script>
+    function sendToWhatsApp() {
+        const phone = "94722983139";
+        const selected = document.querySelector('input[name="pkg"]:checked');
+        
+        if (!selected) {
+            alert("කරුණාකර පැකේජයක් තෝරන්න!");
+            return;
+        }
+
+        const message = encodeURIComponent("Hi Sachini, මම මේ පැකේජ් එක ගන්න කැමතියි: " + selected.value);
+        window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
+    }
+</script>
+
+</body>
+</html>
